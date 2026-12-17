@@ -42,7 +42,7 @@ Four tables (`orders`, `order_details`, `pizzas`, `pizza_types`) are joined into
 | 3.2 | Which pizza sizes are most in demand in each category? | L in Chicken, Supreme and Veggie; S in Classic. Overall, L gives 38% of pizzas and 46% of revenue. |
 | 3.3 | Which pizzas generated the most revenue over the period? | `thai_ckn_l`, `five_cheese_l`, `four_cheese_l`. Chicken holds 6 of the top 15 places. |
 | 3.4 | Is there seasonality or any spikes in average daily sales by month? | Variation is mild: about $2,150–2,370 a day. October is the highest, December the lowest. |
-| 3.5 | How are order values distributed, and is there a “tail” of expensive orders? | Right-skewed. Orders over $100 are 2.7% of orders but 12.3% of revenue. |
+| 3.5 | How are order values distributed, and is there a "tail" of expensive orders? | Right-skewed. Orders over $100 are 2.7% of orders but 12.3% of revenue. |
 | 3.6 | Does the day of the week affect average daily revenue? | Yes: Friday is the strongest day, Sunday the weakest. |
 | 3.7 | Does the distribution of order values differ by day of the week? | Not noticeably: the median is $31–33 on every day. |
 | 3.8 | How are orders distributed by hour of the day, and are there spikes? | Two peaks, 12:00–13:59 and 17:00–18:59, with a lull at 14:00–15:59. |
